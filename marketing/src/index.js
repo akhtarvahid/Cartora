@@ -1,1 +1,1 @@
-console.log('index start');
+import('./bootstrap');

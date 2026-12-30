@@ -1,0 +1,66 @@
+export const cards = [
+  {
+    id: 1,
+    title: "Beautiful Destinations",
+    category: "Travel",
+    description:
+      "Discover amazing places and explore unforgettable destinations.",
+    image: "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=800",
+  },
+  {
+    id: 2,
+    title: "Creative Workspace",
+    category: "Lifestyle",
+    description: "Find inspiration and create something extraordinary.",
+    image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=800",
+  },
+  {
+    id: 3,
+    title: "Mountain Adventures",
+    category: "Adventure",
+    description: "Experience nature and explore beautiful mountain landscapes.",
+    image: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800",
+  },
+  {
+    id: 4,
+    title: "Modern Architecture",
+    category: "Design",
+    description: "Explore modern architecture and stunning design concepts.",
+    image: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=800",
+  },
+  {
+    id: 5,
+    title: "Ocean Escape",
+    category: "Travel",
+    description: "Relax and enjoy beautiful beaches and crystal-clear waters.",
+    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800",
+  },
+  {
+    id: 6,
+    title: "City Exploration",
+    category: "Lifestyle",
+    description: "Explore vibrant cities, cultures and new experiences.",
+    image: "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800",
+  },
+  {
+    id: 7,
+    title: "Forest Retreat",
+    category: "Nature",
+    description: "Reconnect with nature in peaceful green surroundings.",
+    image: "https://images.unsplash.com/photo-1448375240586-882707db888b?w=800",
+  },
+  {
+    id: 8,
+    title: "Minimal Interiors",
+    category: "Design",
+    description: "Get inspired by minimal and beautiful interior spaces.",
+    image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800",
+  },
+  {
+    id: 9,
+    title: "Golden Sunset",
+    category: "Photography",
+    description: "Capture beautiful moments and unforgettable sunsets.",
+    image: "https://images.unsplash.com/photo-1472120435266-53107fd0c44a?w=800",
+  },
+];

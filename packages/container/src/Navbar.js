@@ -85,7 +85,7 @@ const useStyles = makeStyles((theme) => ({
   },
   drawerPaper: {
     width: 260,
-    backgroundColor: "#1e293b",
+    backgroundColor: "#1a2536",
     color: "#fff",
   },
   drawerHeader: {

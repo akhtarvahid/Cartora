@@ -1,11 +1,11 @@
-import React from 'react';
-import MarketingApp from './components/MarketingApp';
+import React from "react";
+import MarketingApp from "./components/MarketingApp";
+import Navbar from "./Navbar";
 
 export default () => {
   return (
     <div>
-      <h1>Navbar</h1>
-      <hr />
+      <Navbar />
       <MarketingApp />
     </div>
   );
